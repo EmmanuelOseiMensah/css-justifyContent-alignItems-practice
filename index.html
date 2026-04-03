@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Flex Box Lab</h2>
+
+    <div class="playground" id="container">
+        <div class="box box-1">1</div>
+        <div class="box box-2">2</div>
+        <div class="box box-3">3</div>
+    </div>
+
+    <div class="controls">
+        <div class="control-group">
+            <h3>Justify Content (Main Axis)</h3>
+            <button onclick="update('jc', 'flex-start')">flex-start</button>
+            <button onclick="update('jc', 'flex-end')">flex-end </button>
+            <button onclick="update('jc', 'center')">center</button>
+            <button onclick="update('jc', 'space-between')">space-between</button>
+            <button onclick="update('jc', 'space-around')">space-around</button>
+            <button onclick="update('jc', 'space-evenly')">space-evenly</button>
+
+        </div>
+
+        <div class="control-group">
+            <h3>Align Item (Cross Axis)</h3>
+            <button onclick="update('ai', 'flex-start')">flex-start</button>
+            <button onclick="update('ai', 'flex-end')">flex-end</button>
+            <button onclick="update('ai', 'center')">center</button>
+            <button onclick="update('ai', 'stretch')">stretch</button>
+            <button onclick="update('ai', 'baseline')">baseline</button>
+        </div>
+
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
